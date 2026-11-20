@@ -1,4 +1,9 @@
-<a href="https://muis.life"><img src="assets/banner.png" alt="Ilyas Istiqama, Fullstack Web Developer" width="100%"></a>
+<a href="https://muis.life">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+    <img src="assets/banner.png" alt="Ilyas Istiqama, Fullstack Web Developer" width="100%">
+  </picture>
+</a>
 
 # Hi, I'm Ilyas 👋
 
@@ -65,7 +70,7 @@ Fullstack Web Developer from **Surabaya, Indonesia**. I build web applications f
       <a href="https://ilyasistiqama.github.io/mental-health-expert-system/">Live demo →</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://muis.life"><img src="assets/banner.png" alt="Portfolio website"></a>
+      <a href="https://muis.life"><img src="assets/projects/portfolio.png" alt="Portfolio website"></a>
       <h3><a href="https://muis.life">Portfolio website</a></h3>
       <p>My personal portfolio: bilingual (EN/ID), light/dark theme, and prerendered for SEO.</p>
       <p><code>React</code> <code>Vite</code> <code>Tailwind CSS</code></p>
