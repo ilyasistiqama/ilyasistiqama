@@ -39,17 +39,23 @@ An offline-capable pricing calculator for home-based food businesses. It calcula
 
 [**Live demo**](https://ilyasistiqama.github.io/COGS-Calculator/) · [**Source code**](https://github.com/ilyasistiqama/COGS-Calculator)
 
+[![Kalkulator HPP mobile screens showing saved products and a price calculation for pandan buns](assets/projects/cogs-calculator.webp)](https://ilyasistiqama.github.io/COGS-Calculator/)
+
 ### Portfolio website
 
 A bilingual portfolio with project write-ups and a detailed work history. Built with React, Vite, and Tailwind CSS, with prerendered pages for search indexing.
 
 [**Portfolio**](https://muis.life) · [**Source code**](https://github.com/ilyasistiqama/profile)
 
+[![Ilyas Istiqama's full-stack developer portfolio cover](assets/projects/portfolio.png)](https://muis.life)
+
 ### Mental Health Expert System
 
 A bilingual, offline-capable educational project built with Vue 3. It demonstrates forward and backward chaining through early-screening questionnaires and signposts professional support.
 
 [**Live demo**](https://ilyasistiqama.github.io/mental-health-expert-system/) · [**Source code**](https://github.com/ilyasistiqama/mental-health-expert-system)
+
+[![Mental Health Expert System mobile screens showing the introduction and a screening question](assets/projects/mental-health-expert-system.webp)](https://ilyasistiqama.github.io/mental-health-expert-system/)
 
 ## Technical skills
 
