@@ -11,7 +11,7 @@ Open to full-stack roles remotely or on-site in East Java or Central Sulawesi.
 ## Professional experience
 
 **PT. Terik Indonesia Inside** · January 2025–present<br>
-Joined as Web Programmer, became Full Stack Developer, and now serve as Staff IT. Lead **SIMPe**, a Laravel SaaS where farm teams can track livestock, feed stock, and finances, and record egg sales through a point-of-sale module. Built tenant data isolation to keep each farm's records separate, implemented subscription billing, and maintain the production stack on Ubuntu with Nginx, MySQL, and Supervisor-managed queue workers. [SIMPe](https://simpe.id) · [Company website](https://terik.id)
+Joined as Web Programmer, became Full Stack Developer, and now serve as Staff IT. Lead **SIMPe**, a Laravel SaaS where farm teams can track livestock, feed stock, and finances, and record egg sales through a point-of-sale module. Built tenant data isolation to keep each farm's records separate, implemented subscription billing, and maintain the production stack on Ubuntu with Nginx, MySQL, and Supervisor-managed queue workers. Built the first web version of **TerikMart POS** and now continue developing its web and Flutter mobile apps. [SIMPe](https://simpe.id) · [Company website](https://terik.id)
 
 **Freelance Web Developer** · May 2024–January 2025<br>
 Built **Synn Store**, a game top-up platform with a digital wallet, reseller management, and a REST API. Worked directly with clients from requirements gathering through launch.
@@ -20,6 +20,24 @@ Built **Synn Store**, a game top-up platform with a digital wallet, reseller man
 Led development of **RMP** and **SERGIO** for Petrokimia Gresik. RMP handles approvals for employee rotations, transfers, and promotions. SERGIO lets employees submit innovations and track their review status. Both use Laravel and PostgreSQL.
 
 ## Selected projects
+
+### Keuangan Toko Setia Abadi
+
+A bookkeeping app for a store with three divisions: Market, Store Operations, and Delivery. Staff record daily sales, receivables, supplier payables, cash, and bank positions. Dashboards, cash flow, and monthly reports are ready to print. Every change is logged with who made it, when, and the values before and after. I built it end to end as a freelance project.
+
+**Stack:** AdonisJS, TypeScript, Vue 3, Inertia, Tailwind CSS, PostgreSQL, PWA
+
+![Keuangan Toko Setia Abadi dashboard on desktop and mobile, with figures blurred](assets/projects/keuangan-setia-abadi.webp)
+
+### TerikMart POS · Web & Mobile
+
+A point-of-sale system for TerikMart egg stores. A Laravel backend serves a web admin and a REST API for a Flutter app used by cashiers, sales staff, couriers, and warehouse staff. It handles Cash, Transfer, and QRIS payments, Bluetooth thermal receipts, deliveries with photo and signature proof, FIFO stock, and stock transfers between branches.
+
+I built the first version of the web app and came back after SIMPe was done to keep developing the web and mobile apps. Recently I upgraded the backend to Laravel 13 and PHP 8.4 and split the API and web modules so both share the same business logic. I also built grade sorting for incoming stock, a supplier quality report with defect rates, and access limits for each branch.
+
+**Stack:** Laravel, PHP, MySQL, REST API, Flutter, BLoC
+
+![TerikMart POS supplier report on the web admin next to the mobile cashier home screen, with figures blurred](assets/projects/terikmart-pos.webp)
 
 ### PDFKit ID · Tanda Tangan PDF
 
@@ -61,7 +79,8 @@ A bilingual, offline-capable educational project built with Vue 3. It demonstrat
 
 | Area | Technologies |
 | --- | --- |
-| Backend | PHP, Laravel, CodeIgniter 4, REST APIs |
-| Frontend | JavaScript, TypeScript, React, Vue, Tailwind CSS, Bootstrap |
+| Backend | PHP, Laravel, CodeIgniter 4, AdonisJS, REST APIs |
+| Frontend | JavaScript, TypeScript, React, Vue, Inertia, Tailwind CSS, Bootstrap |
+| Mobile | Flutter, Dart |
 | Databases | MySQL, PostgreSQL |
 | Production | Ubuntu, Nginx, Supervisor, Git |
