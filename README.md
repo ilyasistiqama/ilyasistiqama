@@ -41,7 +41,7 @@ I built the first version of the web app and came back after SIMPe was done to k
 
 ### PDFKit ID · Tanda Tangan PDF
 
-An installable PDF signing app with 15 companion tools, all processing documents on the device. Users can make scans searchable with Indonesian and English OCR, compare revisions side by side, and batch-sign files with reusable templates. A workflow tool runs merging, OCR, rotation, and watermarking in a single pass.
+An installable PDF signing app with 26 companion tools, all processing documents on the device. Users can make scans searchable with Indonesian and English OCR, compare revisions side by side, and batch-sign files with reusable templates. A workflow tool runs merging, OCR, rotation, and watermarking in a single pass.
 
 The signing editor maps signature placement from the screen to PDF coordinates so signatures land correctly on rotated pages. The repo includes unit tests and browser-based end-to-end tests for signing and the PDF tools.
 
