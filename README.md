@@ -4,7 +4,7 @@
 
 Based in Surabaya, Indonesia. I build and maintain business applications from database design and REST APIs to user interfaces and production deployment.
 
-[**Portfolio**](https://muis.life) · [**LinkedIn**](https://www.linkedin.com/in/muh-ilyas-istiqama) · [**Email**](mailto:ilyasistiqama@gmail.com)
+[**Portfolio**](https://ilyasistiqama.id) · [**LinkedIn**](https://www.linkedin.com/in/muh-ilyas-istiqama) · [**Email**](mailto:ilyasistiqama@gmail.com)
 
 Open to full-stack roles remotely or on-site in East Java or Central Sulawesi.
 
@@ -63,9 +63,9 @@ An offline-capable pricing calculator for home-based food businesses. It calcula
 
 A bilingual portfolio with project write-ups and a detailed work history. Built with React, Vite, and Tailwind CSS, with prerendered pages for search indexing.
 
-[**Portfolio**](https://muis.life) · [**Source code**](https://github.com/ilyasistiqama/profile)
+[**Portfolio**](https://ilyasistiqama.id) · [**Source code**](https://github.com/ilyasistiqama/profile)
 
-[![Ilyas Istiqama's full-stack developer portfolio cover](assets/projects/portfolio.png)](https://muis.life)
+[![Ilyas Istiqama's full-stack developer portfolio cover](assets/projects/portfolio.png)](https://ilyasistiqama.id)
 
 ### Mental Health Expert System
 
