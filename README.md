@@ -61,6 +61,16 @@ I built the first version of the web app and came back after SIMPe was done to k
 
 ![TerikMart POS supplier report on the web admin next to the mobile cashier home screen, with figures blurred](assets/projects/terikmart-pos.webp)
 
+### Dashboard VPS
+
+A monitoring dashboard for the VPS that runs my own apps. It shows whether each app is up, when it was last backed up, server load, certificate and domain expiry, and signs of an intruder. When something is wrong, it gives the command that fixes or investigates it.
+
+The page runs only on my laptop and reads the server over SSH, so no new port or web address is exposed.
+
+**Stack:** Node.js, JavaScript, Python, SSH
+
+![Dashboard VPS showing healthy apps, recent backups, and server load, with fictional data](assets/projects/dashboard-vps.webp)
+
 ### PDFKit ID · Tanda Tangan PDF
 
 An installable PDF signing app with 26 companion tools, all processing documents on the device. Users can make scans searchable with Indonesian and English OCR, compare revisions side by side, and batch-sign files with reusable templates. A workflow tool runs merging, OCR, rotation, and watermarking in a single pass.
