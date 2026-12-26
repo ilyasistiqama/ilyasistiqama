@@ -21,6 +21,28 @@ Led development of **RMP** and **SERGIO** for Petrokimia Gresik. RMP handles app
 
 ## Selected projects
 
+### Kirim Restu · Digital Invitations
+
+A rental platform for digital invitations, live since December 2026. It has 150 designs for 14 occasions, from weddings to business openings. Customers build their own invitation with a live preview, then send each guest a personal link. It covers RSVPs, guest photos, QR check-in at the door, and an event planner with a budget and rundown.
+
+I built all of it: the invitations, the customer panel, and the admin panel, from database design to automated tests. It runs on my own VPS.
+
+**Stack:** AdonisJS, TypeScript, React, Inertia, Tailwind CSS, PostgreSQL
+
+[**Live site**](https://kirimrestu.web.id)
+
+[![Kirim Restu home page next to a wedding invitation on a phone](assets/projects/kirim-restu.webp)](https://kirimrestu.web.id)
+
+### Buku Besar Keuangan Saya · Web & Android
+
+A personal finance system built around the payday cycle. The web app holds budgets, accounts, mutual funds, gold, savings targets, and yearly reports. A Flutter app records daily spending offline and syncs when a connection is available. Recorded and actual balances are reconciled to show any surplus or deficit.
+
+I built the web app, the sync API, and the Android app, and I run the server side on my own VPS. It includes two-factor login, a change history, and encrypted daily backups.
+
+**Stack:** AdonisJS, TypeScript, React, Inertia, Tailwind CSS, PostgreSQL, Flutter, SQLite
+
+![Buku Besar dashboard on the web next to the Android home screen, with fictional data](assets/projects/buku-besar.webp)
+
 ### Keuangan Toko Setia Abadi
 
 A bookkeeping app for a store with three divisions: Market, Store Operations, and Delivery. Staff record daily sales, receivables, supplier payables, cash, and bank positions. Dashboards, cash flow, and monthly reports are ready to print. Every change is logged with who made it, when, and the values before and after. I built it end to end as a freelance project.
