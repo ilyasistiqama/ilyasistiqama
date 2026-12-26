@@ -71,7 +71,7 @@ The signing editor maps signature placement from the screen to PDF coordinates s
 
 [**Live demo**](https://ilyasistiqama.github.io/pdfkit-id/) · [**Source code**](https://github.com/ilyasistiqama/pdfkit-id)
 
-[![PDFKit ID desktop signing workspace showing a signature placed on a PDF](assets/projects/pdfkit-id.webp)](https://ilyasistiqama.github.io/pdfkit-id/)
+[![PDFKit ID desktop signing workspace showing a signature and an approval stamp placed on a PDF](assets/projects/pdfkit-id.webp)](https://ilyasistiqama.github.io/pdfkit-id/)
 
 ### Kalkulator HPP
 
@@ -85,7 +85,7 @@ An offline-capable pricing calculator for home-based food businesses. It calcula
 
 A bilingual portfolio with project write-ups and a detailed work history. Built with React, Vite, and Tailwind CSS, with prerendered pages for search indexing.
 
-[**Portfolio**](https://ilyasistiqama.id) · [**Source code**](https://github.com/ilyasistiqama/profile)
+[**Portfolio**](https://ilyasistiqama.id)
 
 [![Ilyas Istiqama's full-stack developer portfolio cover](assets/projects/portfolio.png)](https://ilyasistiqama.id)
 
