@@ -111,8 +111,8 @@ A bilingual, offline-capable educational project built with Vue 3. It demonstrat
 
 | Area | Technologies |
 | --- | --- |
-| Backend | PHP, Laravel, CodeIgniter 4, AdonisJS, REST APIs |
-| Frontend | JavaScript, TypeScript, React, Vue, Inertia, Tailwind CSS, Bootstrap |
+| Backend | PHP, Laravel, AdonisJS, REST APIs |
+| Frontend | JavaScript, TypeScript, React, Vue, Inertia, Tailwind CSS, Bootstrap, PWA |
 | Mobile | Flutter, Dart |
 | Databases | MySQL, PostgreSQL |
 | Production | Ubuntu, Nginx, Supervisor, Git |
