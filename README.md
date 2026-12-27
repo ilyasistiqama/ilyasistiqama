@@ -25,7 +25,7 @@ Led development of **RMP** and **SERGIO** for Petrokimia Gresik. RMP handles app
 
 A rental platform for digital invitations, live since December 2026. It has 150 designs for 14 occasions, from weddings to business openings. Customers build their own invitation with a live preview, then send each guest a personal link. It covers RSVPs, guest photos, QR check-in at the door, and an event planner with a budget and rundown.
 
-I built all of it: the invitations, the customer panel, and the admin panel, from database design to automated tests. It runs on my own VPS.
+I built all of it: the invitations, the customer panel, and the admin panel, starting from the database design. It runs on my own VPS.
 
 **Stack:** AdonisJS, TypeScript, React, Inertia, Tailwind CSS, PostgreSQL
 
