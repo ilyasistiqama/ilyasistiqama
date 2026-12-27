@@ -79,9 +79,9 @@ The signing editor maps signature placement from the screen to PDF coordinates s
 
 **Stack:** React, TypeScript, pdf.js, pdf-lib, Tesseract.js, PWA
 
-[**Live demo**](https://ilyasistiqama.github.io/pdfkit-id/) · [**Source code**](https://github.com/ilyasistiqama/pdfkit-id)
+[**Live demo**](https://uruspdf.ilyasistiqama.id/) · [**Source code**](https://github.com/ilyasistiqama/pdfkit-id)
 
-[![UrusPDF desktop signing workspace showing a signature placed on a made-up service agreement](assets/projects/uruspdf.webp)](https://ilyasistiqama.github.io/pdfkit-id/)
+[![UrusPDF desktop signing workspace showing a signature placed on a made-up service agreement](assets/projects/uruspdf.webp)](https://uruspdf.ilyasistiqama.id/)
 
 ### Kalkulator HPP
 
