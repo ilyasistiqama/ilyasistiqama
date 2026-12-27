@@ -71,9 +71,9 @@ The page runs only on my laptop and reads the server over SSH, so no new port or
 
 ![Dashboard VPS showing healthy apps, recent backups, and server load, with fictional data](assets/projects/dashboard-vps.webp)
 
-### PDFKit ID · Tanda Tangan PDF
+### UrusPDF
 
-An installable PDF signing app with 26 companion tools, all processing documents on the device. Users can make scans searchable with Indonesian and English OCR, compare revisions side by side, and batch-sign files with reusable templates. A workflow tool runs merging, OCR, rotation, and watermarking in a single pass.
+An installable PDF signing app with 26 companion tools, in Indonesian and English. Documents are processed on the device, and most tools keep working offline. Users can make scans searchable with Indonesian and English OCR, compare revisions side by side, and batch-sign files with reusable templates. A workflow tool runs merging, OCR, rotation, and watermarking in a single pass.
 
 The signing editor maps signature placement from the screen to PDF coordinates so signatures land correctly on rotated pages. The repo includes unit tests and browser-based end-to-end tests for signing and the PDF tools.
 
@@ -81,7 +81,7 @@ The signing editor maps signature placement from the screen to PDF coordinates s
 
 [**Live demo**](https://ilyasistiqama.github.io/pdfkit-id/) · [**Source code**](https://github.com/ilyasistiqama/pdfkit-id)
 
-[![PDFKit ID desktop signing workspace showing a signature and an approval stamp placed on a PDF](assets/projects/pdfkit-id.webp)](https://ilyasistiqama.github.io/pdfkit-id/)
+[![UrusPDF desktop signing workspace showing a signature placed on a made-up service agreement](assets/projects/uruspdf.webp)](https://ilyasistiqama.github.io/pdfkit-id/)
 
 ### Kalkulator HPP
 
