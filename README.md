@@ -14,7 +14,7 @@ Open to full-stack roles remotely or on-site in East Java or Central Sulawesi.
 Joined as Web Programmer, became Full Stack Developer, and now serve as Staff IT. Lead **SIMPe**, a Laravel SaaS where farm teams can track livestock, feed stock, and finances, and record egg sales through a point-of-sale module. Built tenant data isolation to keep each farm's records separate, implemented subscription billing, and maintain the production stack on Ubuntu with Nginx, MySQL, and Supervisor-managed queue workers. Built the first web version of **TerikMart POS** and am now redesigning and continuing its web and Flutter mobile apps. Also help develop the company website. [SIMPe](https://simpe.id) · [Company website](https://terik.id)
 
 **Freelance Web Developer** · May 2024–January 2025<br>
-Continued **Synn Store**, an existing game top-up platform with a digital wallet, reseller management, and a REST API, working feature by feature. Worked directly with clients from requirements gathering through launch.
+Continued **Synn Store**, an existing game top-up platform with a digital wallet, reseller management, and a REST API, working feature by feature. Worked remotely on tasks assigned by a colleague, who handled communication with the clients.
 
 **CV. Mamorasoft** · Application Programmer · May 2022–April 2024<br>
 Led development of **RMP** and **SERGIO** for Petrokimia Gresik. RMP handles approvals for employee rotations, transfers, and promotions. SERGIO lets employees submit innovations and track their review status. Both use Laravel and PostgreSQL.
