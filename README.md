@@ -116,3 +116,4 @@ A bilingual, offline-capable educational project built with Vue 3. It demonstrat
 | Mobile | Flutter, Dart |
 | Databases | MySQL, PostgreSQL |
 | Production | Ubuntu, Nginx, Supervisor, Git |
+| AI tools | Claude Code, Command Code, GLM, DeepSeek |
