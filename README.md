@@ -51,7 +51,7 @@ I built the app and its sync API. Lessons work offline, and progress syncs betwe
 
 **Stack:** Flutter, Dart, Kotlin, SQLite, AdonisJS, TypeScript, PostgreSQL
 
-![Three Cas Cis Cus phone screens: a vocabulary question, the chapter tree, and a speaking exercise](assets/projects/sampai-fluent.webp)
+![Three Cas Cis Cus phone screens: a vocabulary question, the chapter tree, and a speaking exercise](assets/projects/cas-cis-cus.webp)
 
 ### Keuangan Toko Setia Abadi
 
