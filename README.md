@@ -43,6 +43,16 @@ I built the web app, the sync API, and the Android app, and I run the server sid
 
 ![Buku Besar dashboard on the web next to the Android home screen, with fictional data and blurred figures](assets/projects/buku-besar.webp)
 
+### Sampai Fluent · Android
+
+An Android app that turns a 28-chapter English course for Indonesian speakers into short sessions, guided by Kaka the cockatoo. Each chapter ends with an exam: 17 of 20 answers must be right before the next one opens. Older material comes back every day or two, picked by a spaced-repetition scheduler. The app has its own keyboard, so the phone can't correct the spelling.
+
+I built the app and its sync API. Lessons work offline, and progress syncs between phones through my own VPS. Before installing an update, the app checks that it carries the same signing key.
+
+**Stack:** Flutter, Dart, Kotlin, SQLite, AdonisJS, TypeScript, PostgreSQL
+
+![Three Sampai Fluent phone screens: a vocabulary question, the chapter tree, and a speaking exercise](assets/projects/sampai-fluent.webp)
+
 ### Keuangan Toko Setia Abadi
 
 A bookkeeping app for a store with three divisions: Market, Store Operations, and Delivery. Staff record daily sales, receivables, supplier payables, cash, and bank positions. Dashboards, cash flow, and monthly reports are ready to print. Every change is logged with who made it, when, and the values before and after. I built it end to end as a freelance project.
