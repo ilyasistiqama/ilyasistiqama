@@ -75,7 +75,7 @@ I built the first version of the web app. As the project grew, I was entrusted w
 
 A monitoring dashboard for the VPS that runs my own apps. It shows whether each app is up, when it was last backed up, server load, certificate and domain expiry, and signs of an intruder. When something is wrong, it gives the command that fixes or investigates it.
 
-The page runs only on my laptop and reads the server over SSH, so no new port or web address is exposed.
+It also sends Telegram notes for every SSH login (with IP, location and provider), interactive sudo commands, and new open ports, services, cron jobs or sudo members, so the server stays watched while the laptop is off. The page runs only on my laptop and reads the server over SSH, so no new port or web address is exposed.
 
 **Stack:** Node.js, JavaScript, Python, SSH
 
